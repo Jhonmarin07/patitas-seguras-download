@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patitas Seguras - Descarga la App</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #10B981 0%, #0066CC 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 24px;
+            padding: 40px;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        .logo {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 24px;
+            background: linear-gradient(135deg, #10B981 0%, #0066CC 100%);
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+        }
+
+        h1 {
+            font-size: 32px;
+            color: #1F2937;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: #6B7280;
+            margin-bottom: 32px;
+        }
+
+        .description {
+            font-size: 16px;
+            color: #4B5563;
+            line-height: 1.6;
+            margin-bottom: 32px;
+            text-align: left;
+        }
+
+        .features {
+            text-align: left;
+            margin-bottom: 32px;
+        }
+
+        .features h3 {
+            font-size: 20px;
+            color: #1F2937;
+            margin-bottom: 16px;
+        }
+
+        .features ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .features li {
+            padding: 12px 0;
+            border-bottom: 1px solid #E5E7EB;
+            display: flex;
+            align-items: center;
+            color: #4B5563;
+        }
+
+        .features li:last-child {
+            border-bottom: none;
+        }
+
+        .features li::before {
+            content: "✓";
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            background: #10B981;
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 24px;
+            margin-right: 12px;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #10B981 0%, #0066CC 100%);
+            color: white;
+            padding: 16px 48px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 600;
+            margin: 12px 0;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+        }
+
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+        }
+
+        .qr-section {
+            margin-top: 32px;
+            padding-top: 32px;
+            border-top: 2px solid #E5E7EB;
+        }
+
+        .qr-section h3 {
+            font-size: 18px;
+            color: #1F2937;
+            margin-bottom: 16px;
+        }
+
+        .qr-section p {
+            font-size: 14px;
+            color: #6B7280;
+            margin-bottom: 16px;
+        }
+
+        .qr-code {
+            width: 200px;
+            height: 200px;
+            margin: 0 auto;
+            background: #F3F4F6;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            color: #9CA3AF;
+        }
+
+        .note {
+            background: #FEF3C7;
+            border-left: 4px solid #F59E0B;
+            padding: 16px;
+            border-radius: 8px;
+            margin-top: 24px;
+            text-align: left;
+        }
+
+        .note strong {
+            color: #92400E;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .note p {
+            color: #78350F;
+            font-size: 14px;
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        .version {
+            margin-top: 24px;
+            font-size: 12px;
+            color: #9CA3AF;
+        }
+
+        @media (max-width: 640px) {
+            .container {
+                padding: 24px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .subtitle {
+                font-size: 16px;
+            }
+
+            .download-btn {
+                padding: 14px 32px;
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            🐕
+        </div>
+
+        <h1>Patitas Seguras</h1>
+        <p class="subtitle">Conecta dueños de mascotas con paseadores profesionales</p>
+
+        <div class="description">
+            <p>
+                Patitas Seguras es la aplicación que conecta a dueños de mascotas con paseadores profesionales
+                y confiables. Ya sea que necesites alguien que pasee a tu perro o quieras ganar dinero extra
+                como paseador, Patitas Seguras es la solución perfecta.
+            </p>
+        </div>
+
+        <div class="features">
+            <h3>Características Principales:</h3>
+            <ul>
+                <li>Encuentra paseadores verificados cerca de ti</li>
+                <li>Chat en tiempo real con tu paseador/propietario</li>
+                <li>Perfiles completos de mascotas con historial médico</li>
+                <li>Sistema de calificaciones y reseñas</li>
+                <li>Seguimiento GPS de paseos en tiempo real</li>
+                <li>Notificaciones instantáneas</li>
+            </ul>
+        </div>
+
+        <a href="https://expo.dev/accounts/jhonmarin/projects/patitas-gemini-mobile/builds/30299c5f-16de-4aa7-94a1-4d8638d08782"
+           class="download-btn"
+           target="_blank">
+            Descargar APK para Android (VERSIÓN FINAL)
+        </a>
+
+        <div class="qr-section">
+            <h3>Escanea el QR desde tu dispositivo móvil</h3>
+            <p>Abre la cámara de tu teléfono y apunta al QR para descargar directamente</p>
+            <div class="qr-code">
+                <p>Escanea el QR desde la terminal de Expo<br>o usa el link de arriba</p>
+            </div>
+        </div>
+
+        <div class="note" style="border-left-color: #10B981; background: #D1FAE5;">
+            <strong>✅ VERSIÓN FINAL - Todo Corregido:</strong>
+            <p>
+                Este APK incluye TODAS las correcciones y mejoras: visibilidad de inputs completa,
+                actualización automática de datos, y todas las funcionalidades probadas.
+                <strong>¡Lista para usar!</strong> Si instalaste una versión anterior, desinstálala primero.
+            </p>
+        </div>
+
+        <div class="note" style="border-left-color: #0066CC; background: #E3F2FD;">
+            <strong>📱 Guía de Instalación Paso a Paso:</strong>
+            <p>
+                ¿Primera vez instalando un APK? Consulta la guía completa
+                <strong>GUIA_INSTALACION_APK_PASO_A_PASO.md</strong> en el proyecto.
+                Incluye capturas y soluciones a problemas comunes.
+            </p>
+        </div>
+
+        <div class="note" style="border-left-color: #F59E0B; background: #FEF3C7;">
+            <strong>⚠️ Nota de Instalación:</strong>
+            <p>
+                Esta es una versión de prueba (APK). Para instalarla, necesitarás habilitar
+                "Instalar aplicaciones de fuentes desconocidas" en tu dispositivo Android.
+                El proceso es seguro y reversible.
+            </p>
+        </div>
+
+        <div class="version">
+            Versión 1.0.0 (Build 30299c5f) | 4 de Noviembre de 2025 - VERSIÓN FINAL ✅
+        </div>
+    </div>
+
+    <script>
+        // Detección de dispositivo
+        const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+        const isAndroid = /android/i.test(userAgent);
+        const isIOS = /iPad|iPhone|iPod/.test(userAgent) && !window.MSStream;
+
+        if (isIOS) {
+            const note = document.querySelector('.note p');
+            note.innerHTML = 'Esta versión es solo para Android. La versión de iOS estará disponible próximamente en el App Store.';
+        }
+
+        // Analytics (opcional)
+        console.log('Página de descarga de Patitas Seguras cargada');
+        console.log('Dispositivo:', isAndroid ? 'Android' : isIOS ? 'iOS' : 'Otro');
+    </script>
+</body>
+</html>
